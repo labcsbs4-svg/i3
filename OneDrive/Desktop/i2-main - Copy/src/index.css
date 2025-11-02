@@ -1,0 +1,29 @@
+@import 'leaflet/dist/leaflet.css';
+
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.leaflet-div-icon {
+  background: transparent;
+  border: none;
+}
+
+/* Move Jotform AI Chat Bot embedded-agent-container higher to clear bottom navigation */
+.embedded-agent-container {
+  bottom: 80px !important;
+  right: 16px !important;
+  z-index: 40 !important; /* Keep behind mobile menu (z-[1002]) */
+}
